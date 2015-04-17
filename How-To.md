@@ -4,7 +4,9 @@ Describes the necessary steps for using GUITA to trace GUI code of SWT.
 
 ##Installation
 
-Install GUITA plugins into Eclipse.
+Install GUITA plugins into Eclipse:
+1. fetch the zip file from: https://github.com/andre-santos-pt/guita/releases
+2. unzip the archive, into the *dropins* folder of your eclipse installation 
 
 ##Bundle dependency
 
