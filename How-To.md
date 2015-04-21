@@ -13,6 +13,8 @@ Install GUITA plugins into Eclipse:
 
 The plugin contributes with a view to the workbench. When the view is activated the socket port number 1974 is opened for receiving trace requests from the running application.
 
+![GUITA view](https://cloud.githubusercontent.com/assets/11671748/7252753/b9174e42-e82f-11e4-81e2-e08ee86e9d0b.png)
+
 ##Project setup
 
 In each bundle that we want to trace we should include a dependency to the following bundle:
